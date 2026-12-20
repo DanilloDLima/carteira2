@@ -1,6 +1,10 @@
 node_modules
 dist
 dist-ssr
-*.local
-.DS_Store
+.vercel
 .env
+.env.local
+.DS_Store
+motor_python/.cache_cvm
+__pycache__
+*.py[cod]

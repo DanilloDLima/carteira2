@@ -1,0 +1,13 @@
+{
+  "versao_schema": "1.0",
+  "atualizado_em": "2026-12-20T00:00:00",
+  "usd_brl_atual": 5.8,
+  "parametros_valuation": {
+    "bazin_dy_min": 0.06,
+    "taxa_livre_risco_real": 0.06,
+    "spread_real_gordon": 0.03,
+    "trava_g_real_max": 0.04,
+    "projetivo_dy_alvo": 0.06
+  },
+  "ativos": {}
+}
